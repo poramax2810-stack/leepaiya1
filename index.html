@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การบ้า่นวิชา HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>การบ้านวิชา การเขียนเว็บด้วย HTML</h1>
+
+        <p>
+            หน้านี้เป็นตัวอย่างการใส่ข้อความ รูปภาพ และวิดีโอภาษา่ HTML
+            นักเรียนสามารถแก้ไขข้อความ รูปภาพ และไฟล์ css วิดีโอให้เป็นของตนเองได้
+        </p>
+
+        <hr />
+        <h2>ตัวอย่างรูปภาพ</h2>
+        <p>นี่คือตัวอย่างการแสดงผลรูปภาพด้วยแท็ก <code>&lt;img&gt;</code></p>
+
+        <img src="มาย.jpg" alt="ตัวอย่างรูปภาพ" width="400" />
+
+        <div class="note">
+            คำอธิบายรูปภาพ: ก็แค่ไอ้มายที่ขี้มูกโป่ง
+        </div>
+        <hr />
+        <h2>ตัวอย่างวิดีโอ</h2>
+        <p>ตัวอย่างการใส่วิดีโอด้วยแท็ก <code>&lt;video&gt;</code></p>
+        <video src="เต้น.mp4" width="480" controls>
+            เบราว์เซอร์ของคุณไม่รองรับการเล่นด้วยวิดีโอ
+        </video>
+        <div class="note">
+            คำอธิบายวิดีโอ: เต้นงานบวช
+        </div>
+
+        <hr />
+
+        <h2>วิดีโอจาก Youtube</h2>
+        <p>หากวิดีโอนี้อาจดูไม่ได้ในเว็บเนื่องจากกฎของ youtube ให้คลิกปุ่มเพื่อเปิดบน youtube</p>
+
+        <a class="btn-link" href="https://www.youtube.com/watch?v=ZZ5LpwO-An4&list=PLV2ewAgCPCq0DVamOw2sQSAVdFVjA6x78"
+            target="_blank">
+            ดูบน Youtube
+        </a>
+
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/KNQ-9uEclWA?si=AxouWKu9wzR_t9nc"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+</body>
+
+</html>
